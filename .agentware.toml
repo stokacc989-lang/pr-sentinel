@@ -1,0 +1,11 @@
+[project]
+name = "pr-sentinel"
+track = "T5"
+track_name = "Developer Workflow"
+pitch = "PR triage agent that reads the diff, runs the tests, flags the risky change — and cannot be prompt-injected."
+license = "MIT"
+python = ">=3.10"
+
+[demo]
+video = "demo/demo.mp4"
+max_minutes = 3
