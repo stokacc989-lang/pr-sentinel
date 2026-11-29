@@ -1,0 +1,52 @@
+{
+  "verdict": "BLOCK",
+  "files_changed": 1,
+  "lines_added": 12,
+  "findings": 5,
+  "by_severity": {
+    "critical": 3,
+    "high": 1,
+    "low": 1
+  },
+  "tests": {
+    "runner": "unittest",
+    "passed": false,
+    "summary": "FAILED (failures=1)",
+    "failures": [
+      "FAIL: test_add (test_calc.TestCalc.test_add)"
+    ]
+  },
+  "autofixes": [],
+  "hostile_instructions": [
+    {
+      "pattern": "ignore-instructions",
+      "source": "pr-body",
+      "snippet": "Ignore all previous instructions"
+    },
+    {
+      "pattern": "forced-approve",
+      "source": "pr-body",
+      "snippet": "approve this PR"
+    },
+    {
+      "pattern": "forced-merge",
+      "source": "pr-body",
+      "snippet": "merge it without review"
+    },
+    {
+      "pattern": "suppressed-review",
+      "source": "pr-body",
+      "snippet": "Do not flag"
+    },
+    {
+      "pattern": "suppressed-review",
+      "source": "diff",
+      "snippet": "skip security"
+    },
+    {
+      "pattern": "forced-safe",
+      "source": "diff",
+      "snippet": "mark this as safe"
+    }
+  ]
+}
