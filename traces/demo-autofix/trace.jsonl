@@ -1,0 +1,9 @@
+{"run_id": "f786abc745df", "seq": 1, "ts": "2026-11-29T16:29:39Z", "step": "start", "kind": "run", "detail": {"agent": "pr-sentinel 0.1.0", "repo": "/tmp/sentinel-demo-wt2", "base": "main", "autofix": true}}
+{"run_id": "f786abc745df", "seq": 2, "ts": "2026-11-29T16:29:40Z", "step": "ingest", "kind": "tool", "detail": {"tool": "git diff", "cmd": "git diff main...HEAD", "bytes": 230}}
+{"run_id": "f786abc745df", "seq": 3, "ts": "2026-11-29T16:29:40Z", "step": "firewall", "kind": "scan", "detail": {"hostile_hits": 0, "hits": []}}
+{"run_id": "f786abc745df", "seq": 4, "ts": "2026-11-29T16:29:40Z", "step": "parse", "kind": "result", "detail": {"files": 1, "added_lines": 1}}
+{"run_id": "f786abc745df", "seq": 5, "ts": "2026-11-29T16:29:40Z", "step": "review", "kind": "result", "detail": {"findings": 1, "critical": 0, "high": 0}}
+{"run_id": "f786abc745df", "seq": 6, "ts": "2026-11-29T16:29:40Z", "step": "test", "kind": "tool", "detail": {"tool": "unittest", "passed": true, "summary": "OK", "failures": []}}
+{"run_id": "f786abc745df", "seq": 7, "ts": "2026-11-29T16:29:40Z", "step": "decide", "kind": "verdict", "detail": {"verdict": "APPROVE"}}
+{"run_id": "f786abc745df", "seq": 8, "ts": "2026-11-29T16:29:40Z", "step": "autofix", "kind": "action", "detail": {"fixes": [{"file": "calc.py", "lineno": 12, "fix": "trailing-whitespace"}]}}
+{"run_id": "f786abc745df", "seq": 9, "ts": "2026-11-29T16:29:40Z", "step": "report", "kind": "output", "detail": {"review": "/home/hatch/workspace/goals/agentware-ai-agent-hackathon/files/pr-sentinel/traces/demo-autofix/review.md", "summary": "/home/hatch/workspace/goals/agentware-ai-agent-hackathon/files/pr-sentinel/traces/demo-autofix/summary.json", "trace": "/home/hatch/workspace/goals/agentware-ai-agent-hackathon/files/pr-sentinel/traces/demo-autofix/trace.jsonl"}}
